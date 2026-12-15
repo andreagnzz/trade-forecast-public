@@ -1,5 +1,7 @@
 # Trade Forecast
 
+[![CI](https://github.com/andreagnzz/trade-forecast-public/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/andreagnzz/trade-forecast-public/actions/workflows/ci.yml)
+
 Browser-only prototype for Hyperliquid perps: drag your stop on the chart, see the dollar risk live, and the risk-based size follows the drag.
 One key sends a bracket (entry, reduce-only stop-loss trigger, reduce-only post-only take-profit) built to survive partial fills, rejections and reloads.
 Orders go to the Hyperliquid testnet only; mainnet is used read-only for prices.
